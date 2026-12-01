@@ -1,0 +1,10 @@
+[Unit]
+Description=Disable all ACPI wakeup sources
+After=systemd-udev-settle.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/acpi-disable-wakeup
+
+[Install]
+WantedBy=multi-user.target

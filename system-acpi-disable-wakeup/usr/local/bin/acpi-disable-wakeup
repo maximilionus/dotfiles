@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+while read -r device _ status _; do
+    if [[ "$status" == "*enabled" ]]; then
+        printf '%s\n' "$device" > /proc/acpi/wakeup
+    fi
+done < /proc/acpi/wakeup
