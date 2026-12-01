@@ -1,7 +1,21 @@
+fps = 10
+peaks = "off"
+tabs = [ "playback", "recording", "output", "input", "configuration" ]
+
 keybindings = [
-    { key = { F = 1 }, action = { SelectTab = 0 } },
-    { key = { F = 2 }, action = { SelectTab = 1 } },
-    { key = { F = 3 }, action = { SelectTab = 2 } },
-    { key = { F = 4 }, action = { SelectTab = 3 } },
-    { key = { F = 5 }, action = { SelectTab = 4 } },
+    { key = { F = 1 },      action = { SelectTab = 0 } },
+    { key = { Char = "p" }, action = { SelectTab = 0 } },
+    { key = { F = 2 },      action = { SelectTab = 1 } },
+    { key = { Char = "r" }, action = { SelectTab = 1 } },
+    { key = { F = 3 },      action = { SelectTab = 2 } },
+    { key = { Char = "o" }, action = { SelectTab = 2 } },
+    { key = { F = 4 },      action = { SelectTab = 3 } },
+    { key = { Char = "i" }, action = { SelectTab = 3 } },
+    { key = { F = 5 },      action = { SelectTab = 4 } },
+    { key = { Char = "c" }, action = { SelectTab = 4 } },
 ]
+
+[char_sets.default]
+selector_top = "▒"
+selector_middle = "▒"
+selector_bottom = "▒"
