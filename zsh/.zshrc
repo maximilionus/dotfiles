@@ -12,7 +12,7 @@ if [ -d /etc/shellrc.d ]; then
 fi
 
 # Basic options
-setopt autocd beep extendedglob globdots nomatch notify
+setopt beep extendedglob globdots nomatch notify
 
 # Prompt
 precmd() {
